@@ -1,0 +1,56 @@
+# Breek het web
+## Afbeeldingen
+### Waarom afbeeldingen uit kunnen staan?
+_**Uitgeschakeld in de instellingen**_
+
+Als het zo is dat op alle websites geen plaatjes te zien zijn in de browser, dan is de browser waarschijnlijk geconfigureerd om helemaal geen plaatjes te laten zien. Dit kan je testen door te switchen naar een andere browser, of door te checken in je browser settings te checken of images toe gelaten worden. 
+
+Als dit niet door een of andere reden perongeluk is gegaan, kan het uitzetten van images er voor zorgen dat het browsen van het internet sneller wordt. Want je hoeft niet steeds plaatjes te downloaden en te renderen. Wij hier in in Nederland kunnen ons dat waarschijnlijk niet voorstellen, maar er zijn delen van de wereld waar het internet zo langzaam is, dat dit een goede optie is voor het verhogen van je internet. 
+
+_**Design of fetching issue**_
+
+Als plaatjes alleen op sommige sites niet te zien zijn, kan het komen door een fout tijdens het ophalen van de image of door een design fout van de developer. Deze problemen kunnen veroorzaakt worden door adblockers, beveiligingsprogramma's, of ISP's die plaatjes blocken.  
+
+Het meest voorkomende probleem is dat het plaatje niet meer is waar het gehost werd. Als de site nu het plaatje wilt ophalen om het te renderen, krijg je een x image. Ook is het mogelijk dat de developer van de site, tijdens het invullen van de image URL een fout maakt. 
+
+### Hoe kan je dat testen wat een gebruiker ziet als plaatjes geblocked zijn?
+De hoofd manier om dit te simuleren is door het weergeven van afbeeldingen uit te zetten in instellingen van je browser. Of door een browser extensie te downloaden die afbeeldingen blokkeert.
+
+### Voorbeeld Afbeeldingen
+Ik test wat er gebeurt als je geen afbeeldingen ziet, door het weergeven van images uit te zetten in de settings van de chrome browser. Daarna ga op pinterest om te kijken wat een gebruiker dan ervaart. 
+
+_**Pinterest no Images**_
+
+Als de plaatjes op de pinterest site uit staan, kan je nog steeds heel goed door de site navigeren. Alleen zijn de plaatjes, waar pinterest om draaid, niet meer zichtbaar. Wel zijn de blokken waar de plaatjes normaal instaan zichtbaar en gevuld met mooie kleurtjes, dus het is niet een witte lelijke pagina net "broken image" icoontjes.
+Alhoewel de plaatjes niet meer zichtbaar zijn, zijn de gifjes van reclames nog wel te zien.
+
+_**Youtube no thumbnail**_
+
+Als de images op een Youtube pagina uit staan, is de site ook nog goed te gebruiken alleen zijn alle thumbnails van de videos niet zichtbaar. Dit maakt het klikken van een video minder aantrekkelijk, omdat er geen interessante lok foto's meer zichtbaar zijn. Ook zijn de fotos van de gebruikers niet meer te zien, maar dat is niet een heel groot probleem.
+
+## Breedband internet
+
+_**Redenen waarom slecht internet kan onstaan**_
+
+Langzaam internet kan worden veroorzaakt door: te veel gebruikers in je huis, te veel gebruikers in jouw buurt(als je de zelfde provider hebt), als jouw data op is, slecht wifi signaal en of oude apparaten. 
+
+_**Gevolgen slecht internet**_
+
+Dit zorgt ervoor dat je internet ervaring veel slechter wordt, want het laden van data duurt heel lang. Dit kan er zelfs voor zorgen dat bepaalde sites niet te gebruiken zijn, omdat ze te veel data gebruiken. Dit ga ik testen voor mijn internet te vetragen en youtube en netflix te gebruiken.
+
+_**Hoe langzaam internet verhelpen**_
+
+Het verhelpen van langzaam internet hangt af van de reden waarom jouw internet langzaam is. 
+Als het komt door het internet gebruik in jouw huis, moet je kijken of het mogelijk is om je data plan te verhogen. Als dat niet kan, moet je het internet gebruik in jouw huis gaan verdelen.
+
+Als het komt door het internet gebruik in de buurt, zou je kunnen switchen naar een andere ISP of internet gebruiken tijdens dal uren.
+
+Als jouw langzame internet komt omdat je data op is, zijn de opties die je hebt binnen je data plan blijven, door sites of applicaties die veel data nodig hebben te mijden. Of door je data plan te verhogen.
+
+Als je internet langzaam is door een slecht signaal, kan je kijken om je internet te verhogen door je router te verplaatsen en te plaatsen op een centrale plek. Hierdoor is het dichtbij iedereen die gebruik wilt maken van het internet.
+Een
+## Bronnen
+### Afbeeldingen
+* [Waarom plaatjes niet werken](https://www.computerhope.com/issues/ch000813.htm)
+* [Waarom je plaatjes uit zou zetten](https://www.maketecheasier.com/disabling-images-in-browser/)
+### Breedband
