@@ -47,10 +47,22 @@ Als het komt door het internet gebruik in de buurt, zou je kunnen switchen naar 
 
 Als jouw langzame internet komt omdat je data op is, zijn de opties die je hebt binnen je data plan blijven, door sites of applicaties die veel data nodig hebben te mijden. Of door je data plan te verhogen.
 
-Als je internet langzaam is door een slecht signaal, kan je kijken om je internet te verhogen door je router te verplaatsen en te plaatsen op een centrale plek. Hierdoor is het dichtbij iedereen die gebruik wilt maken van het internet.
-Een
+Als je internet langzaam is door een slecht signaal, kan je kijken om je internet te verhogen door je router te verplaatsen en te plaatsen op een centrale plek. Hierdoor is het dichtbij iedereen die gebruik wilt maken van het internet.<br>
+Een andere optie is een router te kopen waarvan de range groter is, of je kan een signaal versterker kopen.
+
+Als je slechte signaal komt door outdated apparaten, is het misschien tijd om het apparaat dat je gebruikt, of de router te vervangen.
+
+_**Redenen waarom slecht internet kan onstaan**_<br>
+Je kan langzaam internet testen door gebruik te maken van de browser devtool. De browser die ik gebruik is de chrome browser, die maakt het mogelijk om de internet snelheid te verlagen naar 3g. 
+
+### testen 
+_**youtube**_
+Als ik de snelheid van de browser op 3g-slow zet, wordt de site natuurlijk een stuk langzamer, maar niet zo langzaam dat het niet meer te gebruiken is. Wel moeten de videos nu afgespeeld worden in 144p, inplaats van 1080 tot 720p. Want op 720p of hoger duur het laden van de videos veel te lang.
+
+_**Netflix**_
 ## Bronnen
 ### Afbeeldingen
 * [Waarom plaatjes niet werken](https://www.computerhope.com/issues/ch000813.htm)
 * [Waarom je plaatjes uit zou zetten](https://www.maketecheasier.com/disabling-images-in-browser/)
 ### Breedband
+* [Langzaam internet oorzaken en oplossingen](https://www.highspeedinternet.com/resources/why-is-my-internet-so-slow)
