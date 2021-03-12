@@ -3,6 +3,7 @@ _**Problemen met breedband**_
 - minder geduld
 - langzaam
 - ISP kan data blokkeren
+- snelheid kan concentratie bepalen<br>
 
 _**Redenen waarom slecht internet kan onstaan**_
 
@@ -10,7 +11,7 @@ Langzaam internet kan worden veroorzaakt door: te veel gebruikers in je huis, te
 
 _**Gevolgen slecht internet**_
 
-Dit zorgt ervoor dat je internet ervaring veel slechter wordt, want het laden van data duurt heel lang. Dit kan er zelfs voor zorgen dat bepaalde sites niet te gebruiken zijn, omdat ze te veel data gebruiken. Dit kan uiteindelijk zorgen voor irritatie of een gebruiker zelfs boos maken, en dat is waarschijnlijk niet de bedoeling van een site.
+Dit zorgt ervoor dat je internet ervaring veel slechter wordt, want het laden van data duurt heel lang. Dit kan er zelfs voor zorgen dat bepaalde sites niet te gebruiken zijn, omdat ze te veel data gebruiken. Dit kan uiteindelijk zorgen voor irritatie of een gebruiker zelfs boos maken, en dat is waarschijnlijk niet de bedoeling van een site. Verder kan het ook de productiviteit en concentratie van een gebruiker verlagen.<br>
 
 _**Hoe kan klant langzaam internet verhelpen**_
 
@@ -31,7 +32,7 @@ _**Hoe kan developer rekening houden met langzaam internet**_
 - Twee websites creeeren, een voor langzaam en een voor snel internet
 - Responsive designen. detecteer langzaam internet en filter de content die veel bandwidth nodig heeft weg.<br>
 
-_**Redenen waarom slecht internet kan ontstaan**_<br>
+_**Hoe kan je langzaam internet simuleren**_<br>
 Je kan langzaam internet testen door gebruik te maken van de browser devtool. De browser die ik gebruik is de chrome browser, die maakt het mogelijk om de internet snelheid te verlagen naar 3g.
 
 ### testen 
