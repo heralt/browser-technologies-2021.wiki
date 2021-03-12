@@ -35,7 +35,3 @@ Als de images op een Youtube pagina uit staan, is de site ook nog goed te gebrui
 ### Afbeeldingen
 * [Waarom plaatjes niet werken](https://www.computerhope.com/issues/ch000813.htm)
 * [Waarom je plaatjes uit zou zetten](https://www.maketecheasier.com/disabling-images-in-browser/)
-### Breedband
-* [Langzaam internet oorzaken en oplossingen](https://www.highspeedinternet.com/resources/why-is-my-internet-so-slow)
-* [develop for slow internet](https://www.wholegraindigital.com/blog/design-for-train-internet/)
-* [Ervaar dailup internet](http://www.56k-emulator.co.uk/?url=https://www.youtube.nl)
