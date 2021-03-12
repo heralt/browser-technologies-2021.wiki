@@ -10,7 +10,7 @@ Langzaam internet kan worden veroorzaakt door: te veel gebruikers in je huis, te
 
 _**Gevolgen slecht internet**_
 
-Dit zorgt ervoor dat je internet ervaring veel slechter wordt, want het laden van data duurt heel lang. Dit kan er zelfs voor zorgen dat bepaalde sites niet te gebruiken zijn, omdat ze te veel data gebruiken. Dit ga ik testen voor mijn internet te vetragen en youtube en netflix te gebruiken.
+Dit zorgt ervoor dat je internet ervaring veel slechter wordt, want het laden van data duurt heel lang. Dit kan er zelfs voor zorgen dat bepaalde sites niet te gebruiken zijn, omdat ze te veel data gebruiken. Dit kan uiteindelijk zorgen voor irritatie of een gebruiker zelfs boos maken, en dat is waarschijnlijk niet de bedoeling van een site.
 
 _**Hoe kan klant langzaam internet verhelpen**_
 
@@ -46,3 +46,4 @@ Door het internet te verlagen naar 3g-slow en op netflix de ervaring the testen,
 * [Langzaam internet oorzaken en oplossingen](https://www.highspeedinternet.com/resources/why-is-my-internet-so-slow)
 * [develop for slow internet](https://www.wholegraindigital.com/blog/design-for-train-internet/)
 * [Ervaar dailup internet](http://www.56k-emulator.co.uk/?url=https://www.youtube.nl)
+* [Psychologie van langzaam internet](https://blog.uptrends.com/web-performance/the-psychology-of-web-performance/)
