@@ -80,3 +80,4 @@ Door het internet te verlagen naar 3g-slow en op netflix de ervaring the testen,
 ### Breedband
 * [Langzaam internet oorzaken en oplossingen](https://www.highspeedinternet.com/resources/why-is-my-internet-so-slow)
 * [develop for slow internet](https://www.wholegraindigital.com/blog/design-for-train-internet/)
+* [Ervaar dailup internet](http://www.56k-emulator.co.uk/?url=https://www.youtube.nl)
