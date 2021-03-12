@@ -1,4 +1,3 @@
-# Breek het web
 ## Afbeeldingen :shipit:
 ### problemen met images op het web
 - Ze kunnen uit staan door een of andere reden
