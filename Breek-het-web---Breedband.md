@@ -40,3 +40,9 @@ Als ik de snelheid van de browser op 3g-slow zet, wordt de site natuurlijk een s
 
 _**Netflix**_-
 Door het internet te verlagen naar 3g-slow en op netflix de ervaring the testen, ben ik erachter gekomen dat het nog te doen is. Videos speelde normaal af en scrollen door de site deed het ook naar behoren. Alleen duurde het laden van videos, net als bij youtube, wat langer. Ook werd er minder van de video geladen tijdens het afspelen.
+
+## Bronnen
+### Breedband
+* [Langzaam internet oorzaken en oplossingen](https://www.highspeedinternet.com/resources/why-is-my-internet-so-slow)
+* [develop for slow internet](https://www.wholegraindigital.com/blog/design-for-train-internet/)
+* [Ervaar dailup internet](http://www.56k-emulator.co.uk/?url=https://www.youtube.nl)
