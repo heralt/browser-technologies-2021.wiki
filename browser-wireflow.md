@@ -12,3 +12,4 @@ This is the initial wireflow:<br>
 **Yes, dat is een van de vereiste. Dat je de core zelf kiest, en dat je kan uitleggen waarom de gekozen functionaliteiten gekozen zijn.** 
 3. Je bouwt de app uit de drie lagen, en dan moet je ook nog de fancy browser-tech kiezen?<br>
 **Nee, in de drie lagen moet de fancy browser-tech al zitten.** 
+# Second sketch
