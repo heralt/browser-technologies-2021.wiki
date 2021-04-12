@@ -13,5 +13,5 @@ This is the initial wireflow:<br>
 3. Je bouwt de app uit de drie lagen, en dan moet je ook nog de fancy browser-tech kiezen?<br>
 **Nee, in de drie lagen moet de fancy browser-tech al zitten.** 
 # Second sketch
-<img src="https://github.com/heralt/browser-technologies-2021/blob/master/project%20utils/wireflow-sketch.png?raw=true" alt="first wireflow" width="600" height="500">
+<img src="https://github.com/heralt/browser-technologies-2021/blob/master/project%20utils/sketch2.1.jpg?raw=true" alt="first wireflow" width="600" height="500">
 <img src="https://github.com/heralt/browser-technologies-2021/blob/master/project%20utils/wireflow-sketch.png?raw=true" alt="first wireflow" width="600" height="500">
