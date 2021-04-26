@@ -13,5 +13,7 @@ This is the initial wireflow:<br>
 3. Je bouwt de app uit de drie lagen, en dan moet je ook nog de fancy browser-tech kiezen?<br>
 **Nee, in de drie lagen moet de fancy browser-tech al zitten.** 
 # Second sketch
+For the second designs I choose to reduce the number of screens needed to use the app. I did this so a user sees everything that the site has to offer at once. This will reduce possible confusion, because there aren't as many ways users can get lost on the site.
+<br><br>
 <img src="https://github.com/heralt/browser-technologies-2021/blob/master/project%20utils/sketch2.1.jpg?raw=true" alt="first wireflow" width="600" height="500">
 <img src="https://github.com/heralt/browser-technologies-2021/blob/master/project%20utils/sketch2.2.jpg?raw=true" alt="first wireflow" width="600" height="500">
